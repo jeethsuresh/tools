@@ -1,0 +1,22 @@
+{
+  "name": "Tools",
+  "slug": "tools",
+  "repository": "https://github.com/jeethsuresh/tools",
+  "canonical": "https://jeethsuresh.github.io/tools/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "b470aa8db6ac0dddc9e1616e7f3930271768355c",
+  "pcr_role": "none",
+  "provided_protocols": [],
+  "consumed_protocols": [],
+  "registry_api_version": null,
+  "interfaces": [
+    [
+      "Browser APIs",
+      "Camera features request browser permission; tools run through their individual browser interfaces."
+    ],
+    [
+      "Utility registry",
+      "Nine enabled tools share the application shell; the playlist and placeholder modules are disabled."
+    ]
+  ]
+}
