@@ -1,0 +1,68 @@
+{
+  "name": "Tools",
+  "category": "Everyday utilities",
+  "headline": "Small tools. Useful every day.",
+  "description": "A browser toolbox for conversions, timing, planning and quick calculations. Pick a utility from the shared sidebar and get to work.",
+  "platforms": [
+    "Web"
+  ],
+  "features": [
+    [
+      "Convert and encode",
+      "Encode or decode Base64, convert CSV and JSON, and generate or scan QR codes."
+    ],
+    [
+      "Keep track of time",
+      "Use a countdown, a stopwatch with laps or the timezone calculator."
+    ],
+    [
+      "Test and calculate",
+      "Try the photo booth’s camera tools or calculate IP subnet masks and network ranges."
+    ],
+    [
+      "Plan the small things",
+      "Keep diary and calendar entries, or split the costs of a poker night with the enabled utilities."
+    ]
+  ],
+  "connections": [
+    [
+      "Browser APIs",
+      "Camera features request browser permission; tools run through their individual browser interfaces."
+    ],
+    [
+      "Utility registry",
+      "Nine enabled tools share the application shell; the playlist and placeholder modules are disabled."
+    ]
+  ],
+  "note": "This is a browser utility collection. Camera and microphone features depend on browser support and explicit permission.",
+  "accent": "#c5d7fa",
+  "evidence": [
+    "tools/registry.ts"
+  ],
+  "slug": "tools",
+  "repository": "https://github.com/jeethsuresh/tools",
+  "canonical": "https://jeethsuresh.github.io/tools/",
+  "reviewed_on": "2026-11-29",
+  "source_revision": "b470aa8db6ac0dddc9e1616e7f3930271768355c",
+  "store_listing": false,
+  "store_url": "https://apps.gravitas.cool",
+  "store_label": "Browse Bazaar",
+  "related": [
+    {
+      "repo": "appstore",
+      "name": "Bazaar"
+    },
+    {
+      "repo": "river",
+      "name": "River"
+    },
+    {
+      "repo": "office",
+      "name": "Office"
+    },
+    {
+      "repo": "spacetime",
+      "name": "Spacetime"
+    }
+  ]
+}
